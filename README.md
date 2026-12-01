@@ -140,7 +140,7 @@ python scripts/train_ppo.py --timesteps 20000 --seed 17
 
 The committed [sample report](reports/synthetic_comparison/research_report.md)
 and [summary CSV](reports/synthetic_comparison/summary.csv) were generated with
-seed 17. The charts and raw fill output are in the same folder.
+seed 17. The machine-readable report outputs are in the same folder. Run the comparison script above to regenerate the PNG charts.
 
 ## Tests
 
